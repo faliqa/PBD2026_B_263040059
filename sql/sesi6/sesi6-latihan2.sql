@@ -1,0 +1,12 @@
+SELECT 
+	p.NAME AS ProductName,
+	pc.NAME AS CategoryName
+FROM Production.Product AS p
+JOIN Production.ProductSubcategory AS ps
+	ON p.ProductSubcategoryID = ps.ProductSubcategoryID
+JOIN Production.ProductCategory AS pc
+	ON ps.ProductCategoryID = pc.ProductCategoryID;
+
+SELECT * FROM Production.Product;
+SELECT * FROM Production.ProductSubcategory;
+SELECT * FROM Production.ProductCategory;
