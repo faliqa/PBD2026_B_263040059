@@ -1,6 +1,6 @@
 SELECT 
 	Emp.BusinessEntityID AS EmployeeID,
-	Emp.FullName AS EmployeeName
+	Emp.FullName AS EmployeeName,
 	Mgr.BusinessEntityID AS ManagerID,
 	Mgr.FullName AS ManagerName
 FROM HumanResources.EmployeeDemo AS Emp
